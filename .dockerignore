@@ -1,0 +1,13 @@
+# Exclude large training artifacts and local files from Docker build context
+final_training_dataset.csv
+final_training_dataset.joblib
+model.ipynb
+
+__pycache__/
+*.py[cod]
+.git/
+.gitignore
+.env
+.venv/
+venv/
+.DS_Store
