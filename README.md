@@ -86,7 +86,7 @@ The container runs as a non-root user (`appuser`), listens on `0.0.0.0:${PORT:-8
 | Variable | Required | Default | Description |
 | :--- | :---: | :--- | :--- |
 | `GEMINI_API_KEY` | No | — | Enables Gemini verification above Logistic Regression. Without it, the app falls back to ML + rules. |
-| `GEMINI_MODEL` | No | `gemini-2.5-flash` | Gemini model ID used for verification. |
+| `GEMINI_MODEL` | No | `gemini-3.5-flash` | Gemini model ID used for verification. |
 | `PORT` | No | `8501` | Port Streamlit binds to inside Docker. |
 
 ## Deployment notes
