@@ -18,7 +18,7 @@ load_dotenv()
 # Configuration & Constants
 # ---------------------------------------------------------
 MODEL_PATH = Path(__file__).resolve().parent / "fake_job_detector_pipeline.joblib"
-DEFAULT_GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
+DEFAULT_GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-3.5-flash")
 GEMINI_TIMEOUT_MS = 15_000
 MAX_GEMINI_TEXT_CHARS = 12_000
 
